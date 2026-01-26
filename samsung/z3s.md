@@ -1,4 +1,4 @@
-# PixelOS 16.1 (Android 16 QPR1) for Galaxy S20+ (y2s)
+# PixelOS 16.1 (Android 16 QPR1) for Galaxy S20 Ultra (z3s)
 
 ---
 
@@ -7,24 +7,24 @@
 
 ---
 
-## Repository: `android_device_samsung_y2s`
+## Repository: `android_device_samsung_z3s`
 
 **2025-11-24**
-*   **Change:** `y2s: Update some soong config variables to bool type`
+*   **Change:** `z3s: Update some soong config variables to bool type`
 *   **Detail:** Changed Soong namespace variables (e.g., `TARGET_USES_CAMERA_*`) from string to boolean type for correct logical evaluation in the build system and HAL conditionals.
 
 **2025-12-01**
-*   **Change:** `y2s: Move soong_config_set to device.mk`
+*   **Change:** `z3s: Move soong_config_set to device.mk`
 *   **Detail:** Relocated `soong_config_set` variable assignments to the main `device.mk` file for better build script organization.
 
 **2025-12-12**
-*   **Change:** `y2s: Switch to device-hubble makefile`
+*   **Change:** `z3s: Switch to device-hubble makefile`
 *   **Detail:** Modified `AndroidProducts.mk` to inherit from the new common `device/samsung/hubble` makefile, integrating the device into the unified "Hubble" configuration system.
-*   **Change:** `y2s: Commonize fingerprint build target`
+*   **Change:** `z3s: Commonize fingerprint build target`
 *   **Detail:** Removed the device-specific fingerprint HAL service target in favor of the common target defined in the `hubble` tree, reducing code duplication.
 
 **2026-01-18**
-*   **Change:** `y2s: Migrate camera extra ID to soong_config_set`
+*   **Change:** `z3s: Migrate camera extra ID to soong_config_set`
 *   **Detail:** Moved the camera extension identifier from a hardcoded makefile variable to a dynamic Soong configuration variable for more flexible build configuration.
 
 ## Repository: `android_device_samsung_universal9830-common`
